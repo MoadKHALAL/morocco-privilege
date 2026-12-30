@@ -1,0 +1,6 @@
+.qodo/
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.env*

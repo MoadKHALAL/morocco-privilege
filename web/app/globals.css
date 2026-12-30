@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Brand: primary #352469, secondary #14838C. The other tokens are tints of these two. */
+@theme {
+  --color-ink: #352469;
+  --color-ink-2: #46327f;
+  --color-teal: #14838c;
+  --color-teal-soft: #8ed5da;
+  --color-paper: #f6f5fa;
+  --color-card: #ffffff;
+  --color-line: #dedaea;
+  --color-muted: #5a547a;
+  --color-signal: #14838c;
+  --font-display: var(--f-display), system-ui, sans-serif;
+  --font-sans: var(--f-body), system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6.4vw, 5rem); line-height: 1.02; letter-spacing: -0.028em; font-weight: 700; }
+h2 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -0.02em; font-weight: 650; }
+h3 { font-size: 1.3rem; line-height: 1.25; letter-spacing: -0.008em; font-weight: 600; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--color-teal); outline-offset: 3px; }
+.bg-ink :focus-visible, .glass :focus-visible { outline-color: var(--color-teal-soft); }
+
+@utility wrap { width: min(100% - 2.5rem, 74rem); margin-inline: auto; }
+@utility section { padding-block: clamp(4rem, 9vw, 7.5rem); }
+@utility num { font-variant-numeric: tabular-nums; }
+@utility btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 3rem; padding: .75rem 1.4rem; border-radius: 999px; font-weight: 600; cursor: pointer;
+  touch-action: manipulation; transition: transform .1s ease-out, background-color .2s ease-out;
+  &:active { transform: scale(.97); }
+}
+@utility btn-signal { background: var(--color-signal); color: #fff; &:hover { background: #0f6b73; } }
+@utility btn-ink { background: var(--color-ink); color: var(--color-paper); &:hover { background: var(--color-ink-2); } }
+@utility btn-line { border: 1px solid currentColor; &:hover { background: color-mix(in srgb, currentColor 10%, transparent); } }
+@utility glass { background: color-mix(in srgb, var(--color-ink) 94%, transparent); backdrop-filter: blur(20px) saturate(180%); }
+@utility field {
+  width: 100%; min-height: 3rem; padding: .6rem .8rem; border-radius: .75rem; font-size: 1rem;
+  background: var(--color-card); border: 1px solid var(--color-line); color: var(--color-ink);
+}
+
+/* Ticket perforation on the booking pass */
+.perf { position: relative; border-top: 2px dashed var(--color-line); }
+.perf::before, .perf::after { content: ""; position: absolute; top: -13px; width: 24px; height: 24px; border-radius: 50%; background: var(--pass-bg, var(--color-paper)); }
+.perf::before { left: -13px; }
+.perf::after { right: -13px; }
+
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .chev { transform: rotate(45deg); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+@media (prefers-reduced-transparency: reduce) { .glass { background: var(--color-ink); backdrop-filter: none; } }
+@media (prefers-contrast: more) { .glass { background: var(--color-ink); } :root { --color-muted: #322c52; --color-line: #7d769c; } }

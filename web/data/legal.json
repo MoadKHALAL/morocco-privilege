@@ -1,0 +1,1213 @@
+{
+ "privacy-policy": {
+  "updated": "April 22, 2026",
+  "blocks": [
+   {
+    "t": "h2",
+    "x": "1. Who We Are"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege (“we”, “our”, “us”) is a FastTrack airport services company based in Marrakech, Morocco, operating at airports across Morocco. We provide VIP arrival and departure assistance, meet & assist services, and private airport transfers."
+   },
+   {
+    "t": "p",
+    "x": "Data Controller: Morocco Privilege, Marrakech, Morocco Website: https://moroccoprivilege.ma Contact: contact@moroccoprivilege.ma"
+   },
+   {
+    "t": "p",
+    "x": "This Privacy Policy applies to all personal data collected through our website, booking forms, emails, and related services."
+   },
+   {
+    "t": "h2",
+    "x": "2. Data We Collect"
+   },
+   {
+    "t": "h3",
+    "x": "Information You Provide Directly"
+   },
+   {
+    "t": "li",
+    "x": "Identity data: first name, last name"
+   },
+   {
+    "t": "li",
+    "x": "Contact data: email address, phone number"
+   },
+   {
+    "t": "li",
+    "x": "Booking data: airport, flight number, flight date and time, flight type, number of passengers, service type, vehicle preference, pick-up address"
+   },
+   {
+    "t": "li",
+    "x": "Account data: username, password (stored encrypted)"
+   },
+   {
+    "t": "li",
+    "x": "Payment data: billing name, billing country (payment card details are processed by PayPal and are never stored on our servers)"
+   },
+   {
+    "t": "li",
+    "x": "Communications: messages you send us through the booking dashboard"
+   },
+   {
+    "t": "h3",
+    "x": "Information Collected Automatically"
+   },
+   {
+    "t": "li",
+    "x": "Technical data: IP address, browser type and version, device type, operating system"
+   },
+   {
+    "t": "li",
+    "x": "Usage data: pages visited, time spent, referring URL"
+   },
+   {
+    "t": "li",
+    "x": "Cookies: session cookies, preference cookies (see Section 9)"
+   },
+   {
+    "t": "h3",
+    "x": "Information From Third Parties"
+   },
+   {
+    "t": "li",
+    "x": "Payment confirmation data from PayPal"
+   },
+   {
+    "t": "li",
+    "x": "Analytics data from Google Analytics (anonymized)"
+   },
+   {
+    "t": "h2",
+    "x": "3. Why We Collect Your Data"
+   },
+   {
+    "t": "li",
+    "x": "To fulfill your booking | confirming, managing, and delivering the FastTrack service you purchased"
+   },
+   {
+    "t": "li",
+    "x": "To process payment | creating and managing your WooCommerce order and PayPal transaction"
+   },
+   {
+    "t": "li",
+    "x": "To create your account | giving you access to your booking history and dashboard"
+   },
+   {
+    "t": "li",
+    "x": "To communicate with you | sending booking confirmations, status updates, and replies to your messages"
+   },
+   {
+    "t": "li",
+    "x": "To improve our services | analyzing usage patterns to enhance the website experience"
+   },
+   {
+    "t": "li",
+    "x": "To meet legal obligations | complying with applicable laws including tax, anti-money laundering, and border regulations"
+   },
+   {
+    "t": "li",
+    "x": "To protect our business | detecting and preventing fraud or security breaches"
+   },
+   {
+    "t": "p",
+    "x": "We do not use your data for automated decision-making or profiling that produces legal or significant effects on you."
+   },
+   {
+    "t": "h2",
+    "x": "4. Legal Basis for Processing"
+   },
+   {
+    "t": "h2",
+    "x": "5. How We Share Your Data"
+   },
+   {
+    "t": "p",
+    "x": "We never sell your personal data. We share it only in the following limited circumstances:"
+   },
+   {
+    "t": "li",
+    "x": "PayPal | to process payments. PayPal’s privacy policy governs their handling of payment data."
+   },
+   {
+    "t": "li",
+    "x": "WooCommerce / Automattic | our e-commerce platform for order management."
+   },
+   {
+    "t": "li",
+    "x": "Google Analytics | anonymized usage analytics. You may opt out via Google’s opt-out tool."
+   },
+   {
+    "t": "li",
+    "x": "Airport and airline authorities | where required by law or necessary to deliver the FastTrack service."
+   },
+   {
+    "t": "li",
+    "x": "Law enforcement or regulators | when required by applicable law, court order, or governmental authority."
+   },
+   {
+    "t": "li",
+    "x": "Business transfers | in the event of a merger, acquisition, or sale of assets, with notice provided to you."
+   },
+   {
+    "t": "p",
+    "x": "All third-party service providers are contractually required to handle your data securely and in compliance with applicable law."
+   },
+   {
+    "t": "h2",
+    "x": "6. Data Retention"
+   },
+   {
+    "t": "li",
+    "x": "Booking records: retained for 7 years to comply with accounting and tax obligations"
+   },
+   {
+    "t": "li",
+    "x": "Account data: retained for as long as your account is active, plus 2 years after last login"
+   },
+   {
+    "t": "li",
+    "x": "Marketing data: retained until you unsubscribe or withdraw consent"
+   },
+   {
+    "t": "li",
+    "x": "Technical/log data: retained for up to 12 months"
+   },
+   {
+    "t": "li",
+    "x": "Support communications: retained for 3 years"
+   },
+   {
+    "t": "p",
+    "x": "When retention periods expire, data is securely deleted or anonymized."
+   },
+   {
+    "t": "h2",
+    "x": "7. Data Security"
+   },
+   {
+    "t": "p",
+    "x": "We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction. These include:"
+   },
+   {
+    "t": "li",
+    "x": "HTTPS / TLS encryption on all data transmissions"
+   },
+   {
+    "t": "li",
+    "x": "Encrypted password storage (bcrypt hashing)"
+   },
+   {
+    "t": "li",
+    "x": "Access controls | only authorized personnel access personal data"
+   },
+   {
+    "t": "li",
+    "x": "Regular security assessments of our website and infrastructure"
+   },
+   {
+    "t": "li",
+    "x": "Payment data processed exclusively through PCI-DSS compliant PayPal | we never store card numbers"
+   },
+   {
+    "t": "p",
+    "x": "No method of transmission over the internet is 100% secure. We encourage you to use a strong unique password and protect your account credentials."
+   },
+   {
+    "t": "h2",
+    "x": "8. Your Rights"
+   },
+   {
+    "t": "p",
+    "x": "Depending on your location, you have some or all of the following rights:"
+   },
+   {
+    "t": "h3",
+    "x": "Everyone"
+   },
+   {
+    "t": "li",
+    "x": "Access | request a copy of the personal data we hold about you"
+   },
+   {
+    "t": "li",
+    "x": "Correction | request correction of inaccurate or incomplete data"
+   },
+   {
+    "t": "li",
+    "x": "Deletion | request erasure of your data (subject to legal retention obligations)"
+   },
+   {
+    "t": "li",
+    "x": "Portability | receive your data in a structured, machine-readable format"
+   },
+   {
+    "t": "li",
+    "x": "Objection | object to processing based on legitimate interests"
+   },
+   {
+    "t": "h3",
+    "x": "EU / UK Residents (GDPR)"
+   },
+   {
+    "t": "li",
+    "x": "Right to restriction of processing"
+   },
+   {
+    "t": "li",
+    "x": "Right to withdraw consent at any time without affecting prior processing"
+   },
+   {
+    "t": "li",
+    "x": "Right to lodge a complaint with your local Data Protection Authority (DPA)"
+   },
+   {
+    "t": "h3",
+    "x": "California Residents (CCPA/CPRA)"
+   },
+   {
+    "t": "li",
+    "x": "Right to know what personal information is collected, used, shared, or sold"
+   },
+   {
+    "t": "li",
+    "x": "Right to opt out of the sale or sharing of personal information (we do not sell data)"
+   },
+   {
+    "t": "li",
+    "x": "Right to non-discrimination for exercising privacy rights"
+   },
+   {
+    "t": "li",
+    "x": "Right to limit use of sensitive personal information"
+   },
+   {
+    "t": "h3",
+    "x": "Canadian Residents (PIPEDA)"
+   },
+   {
+    "t": "li",
+    "x": "Right to access and challenge accuracy of personal information"
+   },
+   {
+    "t": "li",
+    "x": "Right to withdraw consent (with notice)"
+   },
+   {
+    "t": "li",
+    "x": "Right to file a complaint with the Office of the Privacy Commissioner of Canada"
+   },
+   {
+    "t": "h3",
+    "x": "How to Exercise Your Rights"
+   },
+   {
+    "t": "p",
+    "x": "Submit a request to contact@moroccoprivilege.ma with your name, email address, and a description of your request. We will respond within 30 days (45 days for CCPA). We may need to verify your identity before processing the request."
+   },
+   {
+    "t": "h2",
+    "x": "9. Cookies"
+   },
+   {
+    "t": "p",
+    "x": "We use cookies and similar tracking technologies. You can control cookies through your browser settings at any time."
+   },
+   {
+    "t": "h3",
+    "x": "Strictly Necessary Cookies"
+   },
+   {
+    "t": "p",
+    "x": "Required for the website to function. Cannot be disabled. Includes session cookies, login tokens, and shopping cart data."
+   },
+   {
+    "t": "h3",
+    "x": "Analytics Cookies"
+   },
+   {
+    "t": "p",
+    "x": "Google Analytics cookies help us understand how visitors use our site. Data is anonymized. You may opt out at tools.google.com/dlpage/gaoptout."
+   },
+   {
+    "t": "h3",
+    "x": "Functional Cookies"
+   },
+   {
+    "t": "p",
+    "x": "Remember your preferences (language, currency, etc.)."
+   },
+   {
+    "t": "h3",
+    "x": "Payment Cookies"
+   },
+   {
+    "t": "p",
+    "x": "Set by PayPal to enable secure payment processing. Governed by PayPal’s cookie policy."
+   },
+   {
+    "t": "p",
+    "x": "By continuing to use our website you consent to our use of non-essential cookies. You may withdraw consent at any time by adjusting your browser settings or using our cookie preference tool."
+   },
+   {
+    "t": "h2",
+    "x": "10. International Data Transfers"
+   },
+   {
+    "t": "p",
+    "x": "Your data may be transferred to and processed in countries outside your own, including Morocco, the United States (PayPal, Google), and the European Union (hosting infrastructure)."
+   },
+   {
+    "t": "p",
+    "x": "For transfers from the EU/UK, we ensure appropriate safeguards are in place including:"
+   },
+   {
+    "t": "li",
+    "x": "Standard Contractual Clauses (SCCs) approved by the European Commission"
+   },
+   {
+    "t": "li",
+    "x": "Transfers only to countries with an adequacy decision where applicable"
+   },
+   {
+    "t": "li",
+    "x": "Data Processing Agreements with all third-party processors"
+   },
+   {
+    "t": "p",
+    "x": "For other jurisdictions, we apply equivalent protections consistent with applicable local law."
+   },
+   {
+    "t": "h2",
+    "x": "11. Children’s Privacy"
+   },
+   {
+    "t": "p",
+    "x": "Our services are not directed to children under 16 years of age (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal data from children. If you believe we have inadvertently collected data from a child, please contact us immediately at contact@moroccoprivilege.ma and we will delete it promptly."
+   },
+   {
+    "t": "p",
+    "x": "Infant and child passenger data collected during booking (number of children/infants) is used solely to deliver the appropriate service and is not used for any other purpose."
+   },
+   {
+    "t": "h2",
+    "x": "12. Changes to This Policy"
+   },
+   {
+    "t": "p",
+    "x": "We may update this Privacy Policy from time to time to reflect changes in our practices or applicable law. We will notify you of material changes by:"
+   },
+   {
+    "t": "li",
+    "x": "Posting the updated policy on this page with a revised “Last updated” date"
+   },
+   {
+    "t": "li",
+    "x": "Sending an email notification to registered users for significant changes"
+   },
+   {
+    "t": "p",
+    "x": "Your continued use of our services after the effective date of any changes constitutes acceptance of the updated policy. We encourage you to review this page periodically."
+   },
+   {
+    "t": "h2",
+    "x": "13. Contact Us"
+   },
+   {
+    "t": "p",
+    "x": "For any privacy-related questions, requests, or complaints, please contact our Data Protection Officer:"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege FastTrack Airport Services Marrakech, Morocco"
+   },
+   {
+    "t": "p",
+    "x": "Email: contact@moroccoprivilege.ma Website: https://moroccoprivilege.ma"
+   },
+   {
+    "t": "p",
+    "x": "If you are located in the EU/UK and are not satisfied with our response, you have the right to lodge a complaint with your local Data Protection Authority. A list of EU DPAs is available at edpb.europa.eu."
+   },
+   {
+    "t": "p",
+    "x": "Privacy Policy | Morocco Privilege | Last updated April 22, 2026 | Version 1.0"
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "updated": "April 22, 2026",
+  "blocks": [
+   {
+    "t": "h2",
+    "x": "1. Acceptance of Terms"
+   },
+   {
+    "t": "p",
+    "x": "By accessing our website at moroccoprivilege.ma, creating an account, or purchasing any service from Morocco Privilege, you confirm that you have read, understood, and agree to be bound by these Terms and Conditions."
+   },
+   {
+    "t": "p",
+    "x": "If you do not agree to these Terms, you must not use our website or services. These Terms apply to all visitors, users, and customers."
+   },
+   {
+    "t": "p",
+    "x": "If you are booking on behalf of another person or a group, you warrant that you have authority to bind those individuals to these Terms and that you have informed them of the applicable conditions."
+   },
+   {
+    "t": "h2",
+    "x": "2. Our Services"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege provides premium airport FastTrack services at airports across Morocco, including but not limited to:"
+   },
+   {
+    "t": "li",
+    "x": "FastTrack arrival assistance (expedited immigration and customs clearance)"
+   },
+   {
+    "t": "li",
+    "x": "FastTrack departure assistance (priority check-in, security, and boarding)"
+   },
+   {
+    "t": "li",
+    "x": "Meet and Assist Premium (personal escort from aircraft to airport exit or vice versa)"
+   },
+   {
+    "t": "li",
+    "x": "VIP private airport transfers (vehicle with driver)"
+   },
+   {
+    "t": "li",
+    "x": "Baggage assistance"
+   },
+   {
+    "t": "h3",
+    "x": "Service Availability"
+   },
+   {
+    "t": "p",
+    "x": "Services are available at airports listed on our website. Availability may vary by airport, terminal, airline, and flight type (international or domestic). We reserve the right to modify or discontinue services at any airport with reasonable notice."
+   },
+   {
+    "t": "h3",
+    "x": "Service Description"
+   },
+   {
+    "t": "p",
+    "x": "We make every effort to provide accurate descriptions of our services. However, the exact scope of FastTrack assistance may vary depending on the airport, airline cooperation, and flight conditions on the day of service."
+   },
+   {
+    "t": "h2",
+    "x": "3. Booking and Payment"
+   },
+   {
+    "t": "h3",
+    "x": "Making a Booking"
+   },
+   {
+    "t": "p",
+    "x": "To book a service, you must provide accurate and complete information including your full name, email address, flight details, and number of passengers. You are responsible for the accuracy of all information submitted. Morocco Privilege is not liable for service failures resulting from incorrect information provided by the customer."
+   },
+   {
+    "t": "h3",
+    "x": "Booking Confirmation"
+   },
+   {
+    "t": "p",
+    "x": "A booking is confirmed only upon receipt of full payment and issuance of a booking reference number. Pending bookings are not guaranteed until payment is completed and confirmed by our team."
+   },
+   {
+    "t": "h3",
+    "x": "Pricing"
+   },
+   {
+    "t": "li",
+    "x": "All prices are displayed in the currency shown at checkout (Euro by default)"
+   },
+   {
+    "t": "li",
+    "x": "Prices are per service, not per passenger, unless otherwise stated"
+   },
+   {
+    "t": "li",
+    "x": "Infants (aged 0 to 2 years) are free of charge. If more than 2 infants are included in a booking, additional infants are charged at half the adult service price"
+   },
+   {
+    "t": "li",
+    "x": "VAT is applied at the rate displayed during checkout and is included in the final total"
+   },
+   {
+    "t": "li",
+    "x": "VIP transfer pricing is per vehicle, not per passenger"
+   },
+   {
+    "t": "li",
+    "x": "Prices are subject to change without notice, but confirmed bookings will not be retroactively repriced"
+   },
+   {
+    "t": "h3",
+    "x": "Payment"
+   },
+   {
+    "t": "p",
+    "x": "We accept payment via PayPal, credit card, debit card, and bank transfer. Payment must be completed in full before the service is rendered. Bank transfer payments must be received and confirmed at least 48 hours before the scheduled service."
+   },
+   {
+    "t": "p",
+    "x": "All payment transactions are processed securely by PayPal. Morocco Privilege does not store credit card or payment card data."
+   },
+   {
+    "t": "h3",
+    "x": "Currency"
+   },
+   {
+    "t": "p",
+    "x": "Prices are displayed in Euro (EUR). Your bank or payment provider may apply currency conversion fees if your account is held in a different currency. Morocco Privilege is not responsible for any such fees."
+   },
+   {
+    "t": "h2",
+    "x": "4. Cancellations and Refunds"
+   },
+   {
+    "t": "h3",
+    "x": "Cancellation by Customer"
+   },
+   {
+    "t": "li",
+    "x": "More than 48 hours before service: Full refund minus any payment processing fees"
+   },
+   {
+    "t": "li",
+    "x": "24 to 48 hours before service: 50% refund"
+   },
+   {
+    "t": "li",
+    "x": "Less than 24 hours before service: No refund"
+   },
+   {
+    "t": "li",
+    "x": "No-show: No refund"
+   },
+   {
+    "t": "p",
+    "x": "To cancel a booking, contact us at contact@moroccoprivilege.ma with your booking reference number. Cancellations must be submitted in writing."
+   },
+   {
+    "t": "h3",
+    "x": "Cancellation by Morocco Privilege"
+   },
+   {
+    "t": "p",
+    "x": "In the rare event that we are unable to provide the booked service due to circumstances within our control, we will notify you as soon as possible and offer a full refund or an alternative service date."
+   },
+   {
+    "t": "h3",
+    "x": "Flight Changes and Delays"
+   },
+   {
+    "t": "p",
+    "x": "If your flight is delayed or rescheduled, please notify us as soon as possible. We will make reasonable efforts to accommodate the change. If a flight is cancelled by the airline, we will reschedule or refund your service in accordance with the cancellation policy above."
+   },
+   {
+    "t": "h3",
+    "x": "Modifications"
+   },
+   {
+    "t": "p",
+    "x": "Booking modifications (flight date, time, passenger count, service type) are permitted subject to availability and must be requested at least 24 hours before the scheduled service. Modifications may result in a price adjustment."
+   },
+   {
+    "t": "h2",
+    "x": "5. Customer Obligations"
+   },
+   {
+    "t": "p",
+    "x": "To ensure the smooth delivery of our service, you agree to:"
+   },
+   {
+    "t": "li",
+    "x": "Arrive at the agreed meeting point at the confirmed time. A grace period of 15 minutes applies, after which the service may be considered a no-show"
+   },
+   {
+    "t": "li",
+    "x": "Carry a valid passport or travel document and all required visas for your destination"
+   },
+   {
+    "t": "li",
+    "x": "Ensure the number of passengers and amount of luggage does not exceed what was booked"
+   },
+   {
+    "t": "li",
+    "x": "Behave respectfully toward our staff and airport personnel"
+   },
+   {
+    "t": "li",
+    "x": "Follow all airport rules, regulations, and security procedures"
+   },
+   {
+    "t": "li",
+    "x": "Inform us of any special requirements (mobility assistance, medical needs) at the time of booking"
+   },
+   {
+    "t": "li",
+    "x": "Provide accurate flight information including flight number and scheduled times"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege reserves the right to refuse service without refund if a customer behaves in a threatening, abusive, or disruptive manner toward our staff or other passengers."
+   },
+   {
+    "t": "h2",
+    "x": "6. Limitation of Liability"
+   },
+   {
+    "t": "p",
+    "x": "To the fullest extent permitted by applicable law, Morocco Privilege shall not be liable for:"
+   },
+   {
+    "t": "li",
+    "x": "Flight delays, cancellations, or diversions caused by the airline or airport authority"
+   },
+   {
+    "t": "li",
+    "x": "Loss, theft, or damage to personal belongings, luggage, or property"
+   },
+   {
+    "t": "li",
+    "x": "Missed flights due to circumstances outside our direct control"
+   },
+   {
+    "t": "li",
+    "x": "Immigration refusal or customs detention by airport or government authorities"
+   },
+   {
+    "t": "li",
+    "x": "Indirect, incidental, or consequential damages of any kind"
+   },
+   {
+    "t": "li",
+    "x": "Losses resulting from inaccurate booking information provided by the customer"
+   },
+   {
+    "t": "li",
+    "x": "Service disruptions caused by airport security protocols, strikes, or acts of government"
+   },
+   {
+    "t": "p",
+    "x": "Our maximum liability for any claim related to a booking shall not exceed the total amount paid by the customer for that booking."
+   },
+   {
+    "t": "p",
+    "x": "Nothing in these Terms limits our liability for death or personal injury caused by our negligence, fraud, or any liability that cannot be excluded by law."
+   },
+   {
+    "t": "h2",
+    "x": "7. Force Majeure"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege shall not be held liable for failure or delay in performing obligations where such failure results from causes beyond our reasonable control, including but not limited to:"
+   },
+   {
+    "t": "li",
+    "x": "Natural disasters, earthquakes, floods, or extreme weather"
+   },
+   {
+    "t": "li",
+    "x": "Acts of terrorism, war, or civil unrest"
+   },
+   {
+    "t": "li",
+    "x": "Government orders, travel bans, or border closures"
+   },
+   {
+    "t": "li",
+    "x": "Pandemics or public health emergencies"
+   },
+   {
+    "t": "li",
+    "x": "Airport closures or strikes by airport or airline staff"
+   },
+   {
+    "t": "li",
+    "x": "Power outages or major infrastructure failures"
+   },
+   {
+    "t": "p",
+    "x": "In such cases, we will contact you as soon as reasonably possible and offer a reschedule or credit toward a future booking."
+   },
+   {
+    "t": "h2",
+    "x": "8. Intellectual Property"
+   },
+   {
+    "t": "p",
+    "x": "All content on the Morocco Privilege website, including text, images, logos, graphics, icons, and software, is the property of Morocco Privilege or its licensors and is protected by applicable copyright, trademark, and intellectual property laws."
+   },
+   {
+    "t": "p",
+    "x": "You may not reproduce, distribute, modify, transmit, or use any content from our website for commercial purposes without our prior written consent."
+   },
+   {
+    "t": "p",
+    "x": "The Morocco Privilege name, logo, and “FastTrack Airport Services Morocco” are trademarks of Morocco Privilege. Unauthorized use is strictly prohibited."
+   },
+   {
+    "t": "h2",
+    "x": "9. User Accounts"
+   },
+   {
+    "t": "p",
+    "x": "When you complete a confirmed booking, an account may be automatically created for you using your booking details. You are responsible for:"
+   },
+   {
+    "t": "li",
+    "x": "Keeping your login credentials confidential"
+   },
+   {
+    "t": "li",
+    "x": "All activity that occurs under your account"
+   },
+   {
+    "t": "li",
+    "x": "Notifying us immediately of any unauthorized access at contact@moroccoprivilege.ma"
+   },
+   {
+    "t": "p",
+    "x": "We reserve the right to suspend or terminate accounts that violate these Terms, engage in fraudulent activity, or remain inactive for more than 3 years."
+   },
+   {
+    "t": "p",
+    "x": "You may request deletion of your account at any time. See our Privacy Policy for data retention details."
+   },
+   {
+    "t": "h2",
+    "x": "10. Prohibited Conduct"
+   },
+   {
+    "t": "p",
+    "x": "When using our website or services, you agree not to:"
+   },
+   {
+    "t": "li",
+    "x": "Provide false or misleading information in any booking or communication"
+   },
+   {
+    "t": "li",
+    "x": "Attempt to access restricted areas of our website or systems"
+   },
+   {
+    "t": "li",
+    "x": "Use automated tools to scrape, crawl, or extract data from our website"
+   },
+   {
+    "t": "li",
+    "x": "Attempt to interfere with the security, integrity, or performance of our website"
+   },
+   {
+    "t": "li",
+    "x": "Use our services for any unlawful purpose"
+   },
+   {
+    "t": "li",
+    "x": "Resell or transfer bookings without prior written consent"
+   },
+   {
+    "t": "li",
+    "x": "Engage in abusive, threatening, or harassing behavior toward our staff"
+   },
+   {
+    "t": "li",
+    "x": "Impersonate any person or entity"
+   },
+   {
+    "t": "p",
+    "x": "Violation of these prohibitions may result in immediate termination of your booking without refund and permanent suspension of your account."
+   },
+   {
+    "t": "h2",
+    "x": "11. Governing Law"
+   },
+   {
+    "t": "p",
+    "x": "These Terms and Conditions are governed by and construed in accordance with the laws of the Kingdom of Morocco. Specifically, the applicable framework includes:"
+   },
+   {
+    "t": "li",
+    "x": "Law No. 31-08 on Consumer Protection"
+   },
+   {
+    "t": "li",
+    "x": "Law No. 09-08 on Personal Data Protection"
+   },
+   {
+    "t": "li",
+    "x": "The Moroccan Code of Obligations and Contracts (Dahir des Obligations et Contrats)"
+   },
+   {
+    "t": "p",
+    "x": "For customers located in the European Union, your mandatory consumer protection rights under EU law are not affected by the choice of Moroccan law. For customers in other jurisdictions, any mandatory local consumer protection laws will continue to apply."
+   },
+   {
+    "t": "h2",
+    "x": "12. Dispute Resolution"
+   },
+   {
+    "t": "p",
+    "x": "We aim to resolve any disputes quickly and amicably. If you have a complaint:"
+   },
+   {
+    "t": "li",
+    "x": "Contact us first at contact@moroccoprivilege.ma. We will respond within 5 business days and attempt to resolve the matter within 30 days."
+   },
+   {
+    "t": "li",
+    "x": "Mediation | if we cannot reach a resolution, both parties agree to attempt mediation before pursuing legal action."
+   },
+   {
+    "t": "li",
+    "x": "Legal proceedings | unresolved disputes shall be submitted to the competent courts of Marrakech, Morocco, unless otherwise required by mandatory local law in your jurisdiction."
+   },
+   {
+    "t": "p",
+    "x": "EU customers may also use the European Commission’s Online Dispute Resolution platform at ec.europa.eu/consumers/odr."
+   },
+   {
+    "t": "h2",
+    "x": "13. Changes to These Terms"
+   },
+   {
+    "t": "p",
+    "x": "We reserve the right to update or modify these Terms at any time. We will notify you of material changes by posting the updated Terms on this page with a revised “Last updated” date. For significant changes, we will also notify registered users by email."
+   },
+   {
+    "t": "p",
+    "x": "Your continued use of our services after any changes take effect constitutes your acceptance of the updated Terms. If you do not agree to the updated Terms, you must stop using our services."
+   },
+   {
+    "t": "h2",
+    "x": "14. Contact Us"
+   },
+   {
+    "t": "p",
+    "x": "For any questions regarding these Terms and Conditions, please contact us:"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege FastTrack Airport Services Marrakech, Morocco"
+   },
+   {
+    "t": "p",
+    "x": "Email: contact@moroccoprivilege.ma Website: https://moroccoprivilege.ma"
+   },
+   {
+    "t": "p",
+    "x": "Terms and Conditions | Morocco Privilege | Last updated April 22, 2026 | Version 1.0"
+   }
+  ]
+ },
+ "refund-returns": {
+  "updated": "April 22, 2026",
+  "blocks": [
+   {
+    "t": "h2",
+    "x": "1. Overview"
+   },
+   {
+    "t": "p",
+    "x": "At Morocco Privilege, we understand that travel plans can change. This policy outlines clearly when and how refunds are issued for our FastTrack airport services and VIP transfers."
+   },
+   {
+    "t": "p",
+    "x": "Because our services are time-sensitive and require staffing, preparation, and coordination at specific airports, cancellation deadlines are strictly applied. We encourage customers to review this policy carefully before completing a booking."
+   },
+   {
+    "t": "h2",
+    "x": "2. Cancellation and Refund Timeline"
+   },
+   {
+    "t": "p",
+    "x": "Refund eligibility is determined by how far in advance of your scheduled service you submit your cancellation request."
+   },
+   {
+    "t": "tr",
+    "x": "Cancellation Timeframe · Refund Amount · Status"
+   },
+   {
+    "t": "tr",
+    "x": "More than 48 hours before service · 100% minus payment processing fees · Full Refund"
+   },
+   {
+    "t": "tr",
+    "x": "24 to 48 hours before service · 50% of the booking total · Partial Refund"
+   },
+   {
+    "t": "tr",
+    "x": "Less than 24 hours before service · No refund · No Refund"
+   },
+   {
+    "t": "tr",
+    "x": "No-show (service not used) · No refund · No Refund"
+   },
+   {
+    "t": "tr",
+    "x": "Service cancelled by Morocco Privilege · 100% full refund · Full Refund"
+   },
+   {
+    "t": "tr",
+    "x": "Flight cancelled by airline (with proof) · 100% full refund or free reschedule · Full Refund"
+   },
+   {
+    "t": "h2",
+    "x": "3. Eligible Refund Situations"
+   },
+   {
+    "t": "p",
+    "x": "You are entitled to a full or partial refund in the following situations:"
+   },
+   {
+    "t": "li",
+    "x": "You cancel your booking more than 48 hours before the scheduled service"
+   },
+   {
+    "t": "li",
+    "x": "You cancel between 24 and 48 hours before the scheduled service (50% refund)"
+   },
+   {
+    "t": "li",
+    "x": "Morocco Privilege is unable to deliver the service due to reasons within our control"
+   },
+   {
+    "t": "li",
+    "x": "Your flight is officially cancelled by the airline and you provide documentary evidence"
+   },
+   {
+    "t": "li",
+    "x": "You were charged incorrectly or charged more than once for the same service (billing error)"
+   },
+   {
+    "t": "li",
+    "x": "A duplicate booking was made in error and reported to us before the service is rendered"
+   },
+   {
+    "t": "h2",
+    "x": "4. Non-Eligible Situations"
+   },
+   {
+    "t": "p",
+    "x": "Refunds will not be issued in the following situations:"
+   },
+   {
+    "t": "li",
+    "x": "Cancellation made less than 24 hours before the scheduled service"
+   },
+   {
+    "t": "li",
+    "x": "No-show at the agreed meeting point"
+   },
+   {
+    "t": "li",
+    "x": "Service was fully delivered as described"
+   },
+   {
+    "t": "li",
+    "x": "Customer arrived late and missed the service window (more than 15 minutes after the agreed meeting time)"
+   },
+   {
+    "t": "li",
+    "x": "Dissatisfaction with elements outside our control (airport congestion, immigration queue length, airline boarding procedures)"
+   },
+   {
+    "t": "li",
+    "x": "Customer refused or was denied entry to an airport zone due to their own documents or personal circumstances"
+   },
+   {
+    "t": "li",
+    "x": "Change of mind after the service has been rendered"
+   },
+   {
+    "t": "li",
+    "x": "Incorrect passenger information submitted at the time of booking"
+   },
+   {
+    "t": "h2",
+    "x": "5. No-Show Policy"
+   },
+   {
+    "t": "p",
+    "x": "A no-show occurs when a customer fails to arrive at the agreed meeting point within 15 minutes of the confirmed meeting time, without prior notification to our team."
+   },
+   {
+    "t": "p",
+    "x": "In the event of a no-show:"
+   },
+   {
+    "t": "li",
+    "x": "No refund will be issued"
+   },
+   {
+    "t": "li",
+    "x": "Our agent will wait for a maximum of 15 minutes after the agreed time"
+   },
+   {
+    "t": "li",
+    "x": "If you are running late, contact us immediately at contact@moroccoprivilege.ma or via the phone number provided in your booking confirmation"
+   },
+   {
+    "t": "li",
+    "x": "We will make every reasonable effort to accommodate late arrivals when notified in advance"
+   },
+   {
+    "t": "h2",
+    "x": "6. Flight Disruptions"
+   },
+   {
+    "t": "h3",
+    "x": "Flight Delays"
+   },
+   {
+    "t": "p",
+    "x": "If your flight is delayed, please notify us as soon as possible. We will do our best to adjust your service time at no additional charge. Extended delays of more than 6 hours may require rebooking, subject to staff availability."
+   },
+   {
+    "t": "h3",
+    "x": "Flight Cancellations"
+   },
+   {
+    "t": "p",
+    "x": "If your flight is cancelled by the airline, you are entitled to a full refund or a free reschedule. You must provide proof of the airline cancellation (email confirmation, boarding pass, or airline notification). Refund requests due to flight cancellations must be submitted within 7 days of the original service date."
+   },
+   {
+    "t": "h3",
+    "x": "Missed Connections"
+   },
+   {
+    "t": "p",
+    "x": "We are not responsible for missed connections resulting from flight delays or other circumstances outside our control. Our FastTrack service reduces airport processing time but does not guarantee any specific connection time."
+   },
+   {
+    "t": "h3",
+    "x": "Force Majeure"
+   },
+   {
+    "t": "p",
+    "x": "In cases of extraordinary events (natural disasters, strikes, government travel bans, pandemics), we will offer a free reschedule valid for 12 months or a full refund at our discretion. See our Terms and Conditions for full details."
+   },
+   {
+    "t": "h2",
+    "x": "7. How to Request a Refund"
+   },
+   {
+    "t": "li",
+    "x": "Contact us by email Send your refund request to contact@moroccoprivilege.ma with the subject line: Refund Request | [Your Booking Reference]"
+   },
+   {
+    "t": "li",
+    "x": "Include your booking details Provide your full name, booking reference number, service date, and the reason for your cancellation or refund request."
+   },
+   {
+    "t": "li",
+    "x": "Attach supporting documents (if applicable) For flight cancellation refunds, attach proof from the airline. For billing errors, attach your payment confirmation."
+   },
+   {
+    "t": "li",
+    "x": "Receive confirmation We will acknowledge your request within 2 business days and confirm whether it is eligible for a refund."
+   },
+   {
+    "t": "li",
+    "x": "Refund is processed Approved refunds are processed within 10 business days and returned to your original payment method."
+   },
+   {
+    "t": "h2",
+    "x": "8. Processing Times"
+   },
+   {
+    "t": "li",
+    "x": "Request acknowledgement: within 2 business days"
+   },
+   {
+    "t": "li",
+    "x": "Refund decision: within 5 business days of receiving all required information"
+   },
+   {
+    "t": "li",
+    "x": "Refund processing: within 10 business days of approval"
+   },
+   {
+    "t": "li",
+    "x": "Funds arrival: an additional 3 to 10 business days depending on your bank or card provider"
+   },
+   {
+    "t": "h2",
+    "x": "9. Refund Method"
+   },
+   {
+    "t": "p",
+    "x": "All refunds are returned to the original payment method used at the time of booking:"
+   },
+   {
+    "t": "li",
+    "x": "PayPal payments: refunded to your PayPal account"
+   },
+   {
+    "t": "li",
+    "x": "Credit or debit card payments: refunded to the original card"
+   },
+   {
+    "t": "li",
+    "x": "Bank transfer payments: refunded to the originating bank account. Please include your IBAN in your refund request."
+   },
+   {
+    "t": "p",
+    "x": "We do not issue refunds in cash or to a different payment method than the one originally used. If your original payment method is no longer available (closed card or account), please contact us and we will find an alternative solution."
+   },
+   {
+    "t": "p",
+    "x": "Payment processing fees charged by PayPal or your bank are non-refundable and will be deducted from the refund amount where applicable."
+   },
+   {
+    "t": "h2",
+    "x": "10. Disputes and Chargebacks"
+   },
+   {
+    "t": "p",
+    "x": "We encourage you to contact us directly before initiating a chargeback with your bank or payment provider. We respond to all refund requests promptly and aim to resolve issues within 5 business days."
+   },
+   {
+    "t": "p",
+    "x": "Initiating an unjustified chargeback may result in suspension of your account and could affect your ability to book future services with us."
+   },
+   {
+    "t": "p",
+    "x": "If you believe a charge is fraudulent or unauthorized, contact us immediately at contact@moroccoprivilege.ma and we will investigate and act accordingly."
+   },
+   {
+    "t": "h2",
+    "x": "11. Contact Us"
+   },
+   {
+    "t": "p",
+    "x": "For all refund requests and inquiries, please contact us:"
+   },
+   {
+    "t": "p",
+    "x": "Morocco Privilege FastTrack Airport Services Marrakech, Morocco"
+   },
+   {
+    "t": "p",
+    "x": "Email: contact@moroccoprivilege.ma Website: https://moroccoprivilege.ma"
+   },
+   {
+    "t": "p",
+    "x": "We aim to respond to all refund requests within 2 business days. Our team is available Monday to Friday, 9:00 to 18:00 Morocco Time (GMT+1)."
+   },
+   {
+    "t": "p",
+    "x": "Refund and Returns Policy | Morocco Privilege | Last updated April 22, 2026 | Version 1.0"
+   }
+  ]
+ }
+}
